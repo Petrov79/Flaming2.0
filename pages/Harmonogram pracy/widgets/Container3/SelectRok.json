@@ -50,7 +50,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "serverSideFiltering": false,
-  "sourceData": "[\n  {\n    \"label\": \"2025\",\n    \"value\": \"2025\"\n  },\n  {\n    \"label\": \"2026\",\n    \"value\": \"2026\"\n  }\n \n]",
+  "sourceData": "[\n  {\n    \"label\": \"2025\",\n    \"value\": \"2025\"\n  },\n  {\n    \"label\": \"2026\",\n    \"value\": \"2026\"\n  },\n\t  {\n    \"label\": \"2027\",\n    \"value\": \"2027\"\n  }\n \n]",
   "topRow": 1,
   "type": "SELECT_WIDGET",
   "version": 1,
