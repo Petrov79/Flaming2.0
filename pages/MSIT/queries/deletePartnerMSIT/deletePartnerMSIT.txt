@@ -1,0 +1,4 @@
+DELETE FROM msit_partnerzy
+WHERE id = {{ TableMSITpartnerzy.triggeredRow.id }}
+AND msit_id = {{ Number(SelectMSIT.selectedOptionValue) }}
+RETURNING *;
