@@ -1,8 +1,10 @@
-
 WITH wyniki AS (
     SELECT
         j.nazwa_jst AS gmina,
-        gr.rodzaj_gmi_nazwa AS rodzaj_gminy,
+        CASE
+            WHEN j.typ_jst = 'powiat' THEN 'Powiat'
+            ELSE gr.rodzaj_gmi_nazwa
+        END AS rodzaj_gminy,
         m.strategia_msit AS msit,
         m.id_msit AS id_msit
 
@@ -19,7 +21,7 @@ WITH wyniki AS (
 
     WHERE
         '{{ InputGmina.text }}' <> ''
-        AND j.typ_jst = 'gmina'
+        AND j.typ_jst IN ('gmina', 'powiat')
         AND j.nazwa_jst ILIKE '%' || '{{ InputGmina.text }}' || '%'
 )
 
