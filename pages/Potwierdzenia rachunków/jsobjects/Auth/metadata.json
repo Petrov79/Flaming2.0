@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a5e211dd68b24bcec9072a5_3d27cfc6-ab75-49fb-8681-d74f6388d646",
+  "id": "Potwierdzenia rachunków_Auth",
+  "unpublishedCollection": {
+    "name": "Auth",
+    "pageId": "Potwierdzenia rachunków",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "sessionTimer",
+        "value": "null"
+      },
+      {
+        "name": "logoutTimer",
+        "value": "null"
+      }
+    ]
+  }
+}
